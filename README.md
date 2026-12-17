@@ -1,52 +1,56 @@
-# 天钺 SOLARIS · SEU CXXY RoboMaster
+# 天钺 SOLARIS · 东南大学成贤学院 RoboMaster 战队主页
 
-> **战队官网**：东南大学成贤学院天钺（Solaris）机甲大师战队的官方网站，部署在 GitHub Pages 上。
+战队官方主页，纯静态单文件站点，通过 GitHub Pages 发布。
 
 **在线访问**：<https://seu-cx-rm-solaris.github.io/solaris-rm/>
 
-**战队**：东南大学成贤学院 · 天钺（Solaris）RoboMaster 战队
-**中文名**：天钺
-**英文名**：Solaris
-**口号**：秣陵行胜，共赴千山
-**学院**：SEU CXXY（Southeast University Chengxian College）
+| 项目 | 值 |
+| --- | --- |
+| 战队 | 东南大学成贤学院 · 天钺（Solaris）RoboMaster 战队 |
+| 中文名 | 天钺 |
+| 英文名 | Solaris（源自古拉丁语"太阳"） |
+| 口号 | 秣陵行胜，共赴千山 |
+| 27 赛季目标 | RMUL 高校联盟赛 · 步兵 1v1 |
 
----
+## 这个仓库是什么
 
-## 关于天钺 · Solaris
+面向**招新**的战队主页：介绍天钺是谁、27 赛季在做什么、四个技术方向各自招什么人、
+新人怎么上手，以及我们已经开源了哪些东西。
 
-天钺（Solaris）是东南大学成贤学院的 RoboMaster 机甲大师战队：中文名「天钺」，英文名「Solaris」（源自古拉丁语"太阳"）。我们从南京出发，以太阳为名、以"钺"为志，把机械、嵌入式、视觉、算法和运营拧成一股绳——在赛场上自研机器人，在弹丸与装甲之间找工程的答案。
+页面里的数字和进展状态都来自战队代码仓库的实测统计，不是宣传口径。
+没做完的事（整机闭环、标定、实弹）直接写在页面上，不放别人的赛场照片冒充战绩。
 
-- **赛事体系**：RoboMaster（RMUC 超级对抗赛 / RMUL 高校联盟赛 / RMUT 技术挑战赛）
-- **技术栈**：机械结构、嵌入式控制、机器视觉、自瞄、决策算法、通信、运营宣发
-- **招新方向**：机械 / 电控 / 嵌入式 / 视觉算法 / 运营宣发
+## 页面构成
 
-## 27 赛季目标
+```
+index.html          唯一页面，内联 CSS 与 JS，无构建步骤
+├── hero            战队名 / 口号 / 首战目标
+├── #about          关于天钺 + 实测数据（1 台在研 / 4 仓库 / 17.6k 行自研 / 32 篇拆解）
+├── #work           我们在做什么 —— 整机链路图（SVG）+ 进展状态表
+├── #roles          招新方向 —— 电控嵌入式 / 视觉算法 / 机械 / 运营宣发
+├── #tech           技术实况 —— 代码构成图（SVG）+ 工程约定 + 仓库入口
+├── #path           新人上手路径（5 步）
+├── #faq            常见问题
+├── #oss            开源项目与技术博客
+└── #join           招新群二维码
+images/             站点图片资源
+```
 
-- **首站赛事**：[RMUL 高校联盟赛 · 步兵 1v1](https://www.robomaster.com/zh-CN/robo/college-league)
-- **机械基线**：采用 [沈阳理工大学 Ambition 战队](https://www.sylu.edu.cn/info/1004/25520.htm) 开源的
-  [全向轮中供步兵机械方案](https://bbs-web-static.robomaster.com/c100d9800422437a983d742915cf9ece1749118466361/RM2025-%E5%85%A8%E5%90%91%E4%B8%AD%E4%BE%9B%E6%AD%A5%E5%85%B5%E6%9C%BA%E6%A2%B0%E6%96%B9%E6%A1%88%20%E6%B2%88%E9%98%B3%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%20Ambition.pdf)，
-  在此基础上做适配与二次开发
-- **参考**：[RoboMaster 规则/资料中心](https://bbs.robomaster.com/wiki/20204847) · [赛事公告](https://www.robomaster.com/zh-CN/resource/announcement/competition)
+两张技术图为内联 SVG，不依赖外部图床或图表库；`prefers-reduced-motion` 下动画自动关闭。
 
----
+## 关联仓库
 
-## 关联项目
+战队代码托管在 GitHub 组织 [SEU-CX-RM-Solaris](https://github.com/SEU-CX-RM-Solaris)，
+并在 atomgit [seu-cx-solaris](https://atomgit.com/seu-cx-solaris) 保留同步副本。
 
-### [rm-open-source-leaderboard](https://github.com/SEU-CX-RM-Solaris/rm-open-source-leaderboard)
-
-机甲大师（RoboMaster）开源资源目录，由东南大学成贤学院机甲大师战队整理。汇总各战队、个人开发者在 GitHub、Gitee 与 RoboMaster 论坛开源专栏的代码、图纸与项目，并收录 DJI 官方及第三方公司的文档与 SDK。
-
-- **在线目录**：<https://seu-cx-rm-solaris.github.io/rm-open-source-leaderboard/>
-- **分类**：官方资源 / 第三方公司 / 社区框架与工具 / 机械图纸 / 战队开源 / 个人开源 / 论坛开源帖
-- **数据口径**：分类目录，已取消排名机制，不对战队做比较或打分
-
----
-
-## 技术栈
-
-- 纯静态 HTML + CSS + JavaScript，无框架依赖
-- 部署在 GitHub Pages（`main` 分支根目录）
-- 响应式布局，适配桌面与移动端
+| 仓库 | 内容 |
+| --- | --- |
+| [solaris-stm32](https://atomgit.com/seu-cx-solaris/solaris-stm32) | 电控固件：19 号云台与发射机构、20 号麦轮底盘，含上位机脚本与离线回归 |
+| [solaris_vision_26](https://atomgit.com/seu-cx-solaris/solaris_vision_26) | 27 赛季自瞄主线：双进程共享内存、OpenVINO 推理、EKF 跟踪、PnP 解算 |
+| [simple_aim](https://atomgit.com/seu-cx-solaris/simple_aim) | 仅依赖 OpenCV 的教学最小实现（C++） |
+| [simple-aim-py](https://atomgit.com/seu-cx-solaris/simple-aim-py) | 同一套逻辑的 Python 版本 |
+| [rm-open-source-leaderboard](https://github.com/SEU-CX-RM-Solaris/rm-open-source-leaderboard) | RM 开源资源目录 |
+| [solaris-blog-rm-seu-cxxy](https://github.com/SEU-CX-RM-Solaris/solaris-blog-rm-seu-cxxy) | 天钺技术博客 |
 
 ## 本地开发
 
@@ -56,6 +60,12 @@ cd solaris-rm
 # 直接用浏览器打开 index.html，或起任意静态服务器
 python -m http.server 8000
 ```
+
+改完在浏览器里确认桌面端与移动端（390px）都正常再提交。
+
+## 发布
+
+推送到 `main` 分支后 GitHub Pages 自动构建，无需额外部署步骤。
 
 ## License
 
